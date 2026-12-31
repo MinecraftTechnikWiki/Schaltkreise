@@ -1,10 +1,10 @@
 {
   "pack": {
-    "description":"§4Minecraft-Version: 1.21.x",
+    "description":"§4Minecraft-Version: 26.4.1",
     "min_format": [
-      94,
-      1
+      129,
+      0
     ],
-    "max_format": 94
+    "max_format": 129
   }
 }

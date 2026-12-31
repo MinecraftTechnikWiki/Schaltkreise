@@ -6,33 +6,32 @@
   "pools": [
     {
       "rolls": {
+        "type": "minecraft:uniform",
         "min": {
           "type": "minecraft:score",
-          "score": "PZZufG.0Wert",
           "target": {
-              "type": "fixed",
-              "name": "PZZufG.0Min"
-          }
+            "type": "minecraft:fixed",
+            "name": "PZZufG.0Min"
+          },
+          "score": "PZZufG.0Wert"
         },
         "max": {
           "type": "minecraft:score",
-          "score": "PZZufG.0Wert",
           "target": {
-              "type": "fixed",
-              "name": "PZZufG.0Max"
-          }
+            "type": "minecraft:fixed",
+            "name": "PZZufG.0Max"
+          },
+          "score": "PZZufG.0Wert"
         }
       },
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:stone",
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": 0
-            }
-          ]
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": 0
+          }
         }
       ]
     }
